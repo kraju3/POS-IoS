@@ -1,0 +1,18 @@
+# Local Xcode build (optional)
+DerivedData/
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# SwiftPM
+.swiftpm/
+
+# macOS
+.DS_Store
